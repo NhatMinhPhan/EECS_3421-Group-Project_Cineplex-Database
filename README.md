@@ -47,7 +47,7 @@ Finally, use _M-T9-Cineplex-SampleQueries.sql_ to retrieve useful information fr
 - Editing of final report
 - Packaging of relevant files
 
-4. [tfishhy](https://github.com/tfishhy):
+4. [Lucas](https://github.com/tfishhy):
 
 - Project Proposal
 - ER Data Model
